@@ -1,0 +1,31 @@
+*{
+    scroll-behavior:smooth;
+    margin:0;
+    padding:0;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+    height: 80px;
+    background-color: #193b5b;
+    color:white;
+
+    font-family: "Instrument Serif", serif;
+    font-weight: 400;
+    font-style: italic;
+    letter-spacing:1px;
+
+    font-size:20px;
+}
+
+.header-sub {
+    display: flex;
+    gap: 50px;
+    font-family: "Quicksand", sans-serif;
+    letter-spacing:0px;
+    font-style:normal;
+    font-size:12px;
+}
